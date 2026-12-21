@@ -1038,6 +1038,37 @@ nav {
   margin-top: 28px;
 }
 
+/* Paper submission extension announcement */
+.deadline-announcement {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: rgba(0,0,0,0.18);
+  color: var(--cream);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.deadline-announcement strong {
+  display: block;
+  color: var(--gold-light);
+  font-size: 16px;
+}
+.deadline-announcement .extension-note {
+  display: block;
+  color: #f8e8dc;
+  font-size: 12px;
+}
+.original-deadline {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+}
+.deadline .original-deadline { color: var(--text-light); }
+.deadline-announcement .original-deadline { color: #f8e8dc; }
+
 .hero-countdown {
   margin-top: 20px;
   padding: 18px 28px;
@@ -1359,27 +1390,34 @@ footer .gold { color: var(--gold); }
 
     <p class="hero-desc">A peer-reviewed international research symposium for emerging researchers in AI, cybersecurity, cloud computing, data science, software engineering and networking.</p>
 
+    <div class="deadline-announcement">
+      <strong id="extensionHeadline">Paper Submission Deadline Extended!</strong>
+      <span class="original-deadline">Original deadline: <del>20 December 2026</del></span>
+      <strong><time datetime="2026-12-29T23:59:00+05:30">29 December 2026 · 23:59 IST</time></strong>
+      <span class="extension-note">All other conference dates remain unchanged.</span>
+    </div>
+
     <div class="hero-cta">
       <a href="https://portal.prasit.in/auth/register" class="btn btn-gold btn-lg" target="_blank" rel="noopener">Submit Your Paper</a>
       <a href="#cfp" class="btn btn-outline btn-lg" onclick="show('cfp')">View Call for Papers</a>
     </div>
 
     <div class="hero-countdown" id="heroCountdown">
-      <div class="countdown-label" id="cdLabel">Paper Submission Deadline</div>
+      <div class="countdown-label" id="cdLabel">Extended Submission Deadline</div>
       <div class="countdown-clock" id="cdClock">
         <div class="countdown-unit"><span id="cdDays">--</span><label>Days</label></div>
         <div class="countdown-unit"><span id="cdHours">--</span><label>Hours</label></div>
         <div class="countdown-unit"><span id="cdMins">--</span><label>Minutes</label></div>
       </div>
-      <div class="countdown-sub" id="cdSub">20 December 2026 · 23:59 IST</div>
+      <div class="countdown-sub" id="cdSub">29 December 2026 · 23:59 IST</div>
     </div>
 
     <p>
 
     <div class="hero-dates">
       <div class="hero-date">
-        <div class="label">Paper Submission</div>
-        <div class="value">20 Dec 2026</div>
+        <div class="label">Extended Submission</div>
+        <div class="value">29 Dec 2026</div>
       </div>
       <div class="hero-date">
         <div class="label">Review Notification</div>
@@ -1410,7 +1448,7 @@ footer .gold { color: var(--gold); }
     <div class="section-title">PRASIT 2027 at a glance</div>
     <div class="glance-grid">
       <div class="glance-item"><div class="glance-val">15–16 Feb</div><div class="glance-lbl">Conference</div></div>
-      <div class="glance-item"><div class="glance-val">20 Dec 2026</div><div class="glance-lbl">Submission Deadline</div></div>
+      <div class="glance-item"><div class="glance-val">29 Dec 2026</div><div class="glance-lbl">Extended Submission Deadline</div></div>
       <div class="glance-item"><div class="glance-val">Online</div><div class="glance-lbl">Conference Format</div></div>
       <div class="glance-item"><div class="glance-val">6</div><div class="glance-lbl">Research Tracks</div></div>
       <div class="glance-item"><div class="glance-val">3</div><div class="glance-lbl">Reviewers Per Paper</div></div>
@@ -1710,12 +1748,13 @@ footer .gold { color: var(--gold); }
   <div class="hero hero-sm">
     <div class="hero-tag">Call for Papers</div>
     <h1>Submit your research</h1>
-    <p>Original, unpublished research in CS/IT from BTech &amp; MTech students<br><span style="font-size:10.5px;opacity:0.65">Last updated: 8 August 2026</span></p>
+    <p>Original, unpublished research in CS/IT from BTech &amp; MTech students<br><span style="font-size:10.5px;opacity:0.65">Last updated: 21 December 2026</span></p>
   </div>
 
   <div class="section">
     <div class="section-title">Submission guidelines</div>
     <div class="section-sub">Read carefully before submitting</div>
+    <div class="notice"><strong>Extended paper submission deadline:</strong> <del>20 December 2026</del> &nbsp; <strong>29 December 2026 · 23:59 IST</strong>. All other conference dates remain unchanged.</div>
     <div class="sub-format">
       <h4>Paper format requirements</h4>
       <ul>
@@ -1774,7 +1813,7 @@ footer .gold { color: var(--gold); }
   <div class="hero hero-sm">
     <div class="hero-tag">Important Dates</div>
     <h1>PRASIT 2027 timeline</h1>
-    <p>All deadlines are at 23:59 IST (Indian Standard Time)<br><span style="font-size:10.5px;opacity:0.65">Last updated: 8 August 2026</span></p>
+    <p>All deadlines are at 23:59 IST (Indian Standard Time)<br><span style="font-size:10.5px;opacity:0.65">Last updated: 21 December 2026</span></p>
   </div>
 
   <div class="section">
@@ -1787,7 +1826,7 @@ footer .gold { color: var(--gold); }
         <tbody>
           <tr><td>Conference website live</td><td class="deadline">August 2026</td><td><span class="badge badge-open">Live</span></td></tr>
           <tr><td>Call for papers opens</td><td class="deadline">1 September 2026</td><td><span class="badge badge-soon">Open</span></td></tr>
-          <tr><td>Paper submission deadline</td><td class="deadline">20 December 2026</td><td><span class="badge badge-soon">Open</span></td></tr>
+          <tr><td>Extended paper submission deadline</td><td class="deadline"><span class="original-deadline">Original: <del>20 December 2026</del></span><time datetime="2026-12-29T23:59:00+05:30">29 December 2026</time></td><td><span class="badge badge-soon" id="submissionStatus">Extended</span></td></tr>
           <tr><td>Review assignment complete</td><td class="deadline">25 December 2026</td><td><span class="badge badge-gold">Scheduled</span></td></tr>
           <tr><td>Review deadline</td><td class="deadline">24 January 2027</td><td><span class="badge badge-gold">Scheduled</span></td></tr>
           <tr><td>Acceptance notification</td><td class="deadline">29 January 2027</td><td><span class="badge badge-gold">Scheduled</span></td></tr>
@@ -1796,7 +1835,7 @@ footer .gold { color: var(--gold); }
         </tbody>
       </table>
     </div>
-    <div class="notice">Deadlines are firm. No extensions will be granted. Plan your submission timeline accordingly.</div>
+    <div class="notice">The paper submission deadline has been extended to 29 December 2026, 23:59 IST. All other dates remain unchanged. Plan your submission accordingly.</div>
   </div>
 </div>
 
@@ -2582,7 +2621,7 @@ const VALID_PAGES = ['home','about','cfp','dates','committee','review','publicat
 
 // ── Countdown timer — cycles automatically to the next upcoming deadline ──
 const CONFERENCE_DEADLINES = [
-  { label: 'Paper Submission Deadline',        date: '2026-12-20T23:59:00+05:30', display: '20 December 2026 · 23:59 IST' },
+  { label: 'Extended Submission Deadline',     date: '2026-12-30T00:00:00+05:30', display: '29 December 2026 · 23:59 IST' },
   { label: 'Review Deadline',                  date: '2027-01-24T23:59:00+05:30', display: '24 January 2027 · 23:59 IST' },
   { label: 'Acceptance Notification',          date: '2027-01-29T23:59:00+05:30', display: '29 January 2027 · 23:59 IST' },
   { label: 'Camera-Ready Submission Deadline', date: '2027-02-07T23:59:00+05:30', display: '07 February 2027 · 23:59 IST' },
@@ -2596,6 +2635,18 @@ function updateCountdown() {
   if (!labelEl) return; // countdown widget not on this page
 
   const now = new Date();
+  // Submissions remain open through the entire 23:59 minute on 29 December IST.
+  const submissionClosed = now >= new Date(CONFERENCE_DEADLINES[0].date);
+  const submissionStatus = document.getElementById('submissionStatus');
+  const extensionHeadline = document.getElementById('extensionHeadline');
+  if (submissionStatus) {
+    submissionStatus.textContent = submissionClosed ? 'Closed' : 'Extended';
+    submissionStatus.classList.toggle('badge-soon', !submissionClosed);
+    submissionStatus.classList.toggle('badge-gold', submissionClosed);
+  }
+  if (extensionHeadline) {
+    extensionHeadline.textContent = submissionClosed ? 'Extended Paper Submission Deadline Closed' : 'Paper Submission Deadline Extended!';
+  }
   const next = CONFERENCE_DEADLINES.find(d => new Date(d.date) > now);
 
   if (!next) {
